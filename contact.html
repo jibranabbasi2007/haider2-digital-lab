@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Haider-2 Digital Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+  <nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-mark">H<sup>2</sup></span>
+    <div class="logo-text">
+      <span class="logo-main">DIGITAL LAB</span>
+      <span class="logo-sub">SKARDU</span>
+    </div>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-tag">Get In Touch</span>
+      <h1>Contact <em>Us</em></h1>
+      <p>Have a question or want to discuss a project? We'd love to hear from you.</p>
+    </div>
+  </header>
+
+  <section class="contact-section section">
+    <div class="container contact-grid">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Let's <em>Connect</em></h3>
+        <p>Whether you're planning a wedding, need digital prints, or have a creative project in mind — reach out and let's make something beautiful together.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Visit Us</strong>
+              <p>Haider-2 Digital Lab<br>Skardu, Gilgit-Baltistan<br>Pakistan</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <p><a href="tel:+92XXXXXXXXXX">+92 XXX XXXXXXX</a></p>
+              <p>Mon–Sat, 9am–7pm</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email Us</strong>
+              <p><a href="mailto:info@haider2lab.pk">info@haider2lab.pk</a></p>
+              <p>We reply within 24 hours</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/92XXXXXXXXXX" target="_blank">Message us on WhatsApp</a></p>
+              <p>For quick inquiries</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links mt-30">
+          <a href="#" class="social-link" aria-label="Facebook">fb</a>
+          <a href="#" class="social-link" aria-label="Instagram">ig</a>
+          <a href="#" class="social-link" aria-label="WhatsApp">wa</a>
+          <a href="#" class="social-link" aria-label="YouTube">yt</a>
+        </div>
+
+        <!-- Map embed area -->
+        <div class="map-area">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13240.505!2d73.4353354!3d34.3679144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e09e23d4a4d8cd%3A0xfbe92c6647ff5289!2sHaider-2%20Digital%20Lab!5e0!3m2!1sen!2spk!4v1234567890"
+            width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-wrap">
+        <h3>Send a <em>Message</em></h3>
+        <div class="form-status" id="formStatus"></div>
+        <form class="contact-form" id="contactForm" action="php/contact.php" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" required placeholder="Muhammad Ali" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+92 300 0000000" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">-- Select a service --</option>
+              <option value="wedding-photography">Wedding Photography</option>
+              <option value="videography">Videography</option>
+              <option value="digital-printing">Digital Printing</option>
+              <option value="photo-albums">Photo Albums</option>
+              <option value="portraits">Portrait Session</option>
+              <option value="restoration">Photo Restoration</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project or inquiry..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQs</span>
+        <h2>Common <em>Questions</em></h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question">How far in advance should I book for my wedding? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>We recommend booking at least 2–3 months in advance for wedding photography, especially during peak summer season (May–September) when Skardu sees the most weddings. For weekend dates in peak season, 4–6 months ahead is ideal.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you travel outside Skardu for shoots? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Yes! We cover all of Gilgit-Baltistan including Hunza, Gilgit, Ghanche, Shigar, and beyond. Travel fees apply for destinations more than 50km from Skardu. Contact us for a custom quote.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How long does photo editing and delivery take? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>For weddings, we deliver your online gallery within 3–4 weeks. Portrait sessions are delivered within 48–72 hours. Rush delivery is available for an additional fee.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is your cancellation policy? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>A 30% non-refundable deposit is required to secure your date. Cancellations made 30+ days before the event receive a refund of the remaining balance. Cancellations within 30 days are non-refundable but the booking can be rescheduled once.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you offer same-day digital printing? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Yes! Standard photo prints (up to 8×10) can be done same-day if you bring your files in the morning. Larger formats and albums require 1–3 days. We also accept USB drives, phones, and email submissions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+        <span class="logo-mark">H<sup>2</sup></span>
+        <div class="logo-text"><span class="logo-main">DIGITAL LAB</span><span class="logo-sub">SKARDU</span></div>
+      </a>
+        <p>Skardu's premier digital lab & wedding photography studio.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Find Us</h4>
+        <p>📍 Skardu, Gilgit-Baltistan</p>
+        <p>📞 +92 XXX XXXXXXX</p>
+        <p>🕐 Mon–Sat: 9am – 7pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Haider-2 Digital Lab. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

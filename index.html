@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Haider-2 Digital Lab | Wedding Photography & Digital Lab — Skardu</title>
+<meta name="description" content="Skardu's #1 wedding photography studio & digital lab. Capturing nikah, baraat, mehndi, walima against Karakoram's epic backdrop."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-box">
+    <div class="loader-logo">H<sup>2</sup></div>
+    <div class="loader-text">DIGITAL LAB</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <div class="loader-pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-mark">H<sup>2</sup></span>
+    <div class="logo-text">
+      <span class="logo-main">DIGITAL LAB</span>
+      <span class="logo-sub">SKARDU</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta">📅 Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=80')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=80')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=80')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=80')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">📍 Skardu, Gilgit-Baltistan</div>
+    <h1 class="hero-h1">
+      <span class="h1-line">WHERE LOVE</span>
+      <span class="h1-line italic">Meets Mountains</span>
+      <span class="h1-line">IS FOREVER</span>
+    </h1>
+    <p class="hero-desc">Premium wedding photography & digital lab in the heart of the Karakoram. Nikah • Baraat • Mehndi • Walima</p>
+    <div class="hero-btns">
+      <a href="gallery.html" class="btn-gold">✦ View Our Work</a>
+      <a href="booking.html" class="btn-outline-white">📅 Book a Session</a>
+    </div>
+  </div>
+
+  <div class="hero-slide-dots" id="slideDots">
+    <button class="dot active" onclick="goSlide(0)"></button>
+    <button class="dot" onclick="goSlide(1)"></button>
+    <button class="dot" onclick="goSlide(2)"></button>
+    <button class="dot" onclick="goSlide(3)"></button>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat"><span class="hnum" data-target="500">0</span><sup>+</sup><small>Weddings</small></div>
+    <div class="hstat-sep"></div>
+    <div class="hstat"><span class="hnum" data-target="8">0</span><sup>+</sup><small>Years</small></div>
+    <div class="hstat-sep"></div>
+    <div class="hstat"><span class="hnum" data-target="1200">0</span><sup>+</sup><small>Clients</small></div>
+    <div class="hstat-sep"></div>
+    <div class="hstat"><span class="hnum" data-target="5">0</span><sup>★</sup><small>Rating</small></div>
+  </div>
+</section>
+
+<!-- MARQUEE BAND -->
+<div class="marquee-band">
+  <div class="marquee-inner">
+    <span>Nikah Photography</span><em>✦</em>
+    <span>Baraat Coverage</span><em>✦</em>
+    <span>Mehndi Night</span><em>✦</em>
+    <span>Walima Reception</span><em>✦</em>
+    <span>Digital Lab Printing</span><em>✦</em>
+    <span>Wedding Albums</span><em>✦</em>
+    <span>Drone Footage</span><em>✦</em>
+    <span>Photo Restoration</span><em>✦</em>
+    <span>Nikah Photography</span><em>✦</em>
+    <span>Baraat Coverage</span><em>✦</em>
+    <span>Mehndi Night</span><em>✦</em>
+    <span>Walima Reception</span><em>✦</em>
+    <span>Digital Lab Printing</span><em>✦</em>
+    <span>Wedding Albums</span><em>✦</em>
+    <span>Drone Footage</span><em>✦</em>
+    <span>Photo Restoration</span><em>✦</em>
+  </div>
+</div>
+
+<!-- WEDDING MOMENTS SECTION — 40+ PHOTOS -->
+<section class="moments-section" id="moments">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-tag">Our Portfolio</span>
+      <h2 class="sec-title">Wedding <em>Moments</em></h2>
+      <p class="sec-sub">Click any category to explore our photography collection</p>
+    </div>
+
+    <!-- CATEGORY BUTTONS -->
+    <div class="moment-cats">
+      <button class="mcat-btn active" onclick="showCategory('all', this)">
+        <span class="mcat-icon">✨</span>All Photos
+      </button>
+      <button class="mcat-btn" onclick="showCategory('nikah', this)">
+        <span class="mcat-icon">🤍</span>Nikah
+      </button>
+      <button class="mcat-btn" onclick="showCategory('baraat', this)">
+        <span class="mcat-icon">🐎</span>Baraat
+      </button>
+      <button class="mcat-btn" onclick="showCategory('mehndi', this)">
+        <span class="mcat-icon">🌿</span>Mehndi
+      </button>
+      <button class="mcat-btn" onclick="showCategory('walima', this)">
+        <span class="mcat-icon">💫</span>Walima
+      </button>
+      <button class="mcat-btn" onclick="showCategory('couple', this)">
+        <span class="mcat-icon">💑</span>Couple
+      </button>
+      <button class="mcat-btn" onclick="showCategory('detail', this)">
+        <span class="mcat-icon">💍</span>Details
+      </button>
+    </div>
+
+    <!-- PHOTO GRID — 42 PHOTOS -->
+    <div class="photo-grid" id="photoGrid">
+
+      <!-- NIKAH (8 photos) -->
+      <div class="pgrid-item" data-cat="nikah" data-title="Nikah Ceremony — Skardu" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1602673221577-0b56d7ce446b?w=600&q=80" alt="Nikah ceremony" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Sacred Union</span></div>
+      </div>
+      <div class="pgrid-item pgrid-tall" data-cat="nikah" data-title="Nikah — Signing the Contract" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Nikah signing" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">The Vows</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="nikah" data-title="Bride at Nikah" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Nikah bride" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Bridal Grace</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="nikah" data-title="Nikah Quran Ceremony" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Nikah Quran" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Blessed Moment</span></div>
+      </div>
+      <div class="pgrid-item pgrid-wide" data-cat="nikah" data-title="Nikah — Family Gathering" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80" alt="Nikah family" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Family Blessings</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="nikah" data-title="Groom at Nikah" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1478147427282-58a87a433b40?w=600&q=80" alt="Groom nikah" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Handsome Groom</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="nikah" data-title="Nikah Close-Up" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Nikah closeup" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Intimate Nikah</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="nikah" data-title="Nikah Night" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Nikah night" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Nikah</span><span class="pgrid-title">Nikah Evening</span></div>
+      </div>
+
+      <!-- BARAAT (8 photos) -->
+      <div class="pgrid-item pgrid-tall" data-cat="baraat" data-title="Baraat Procession" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Baraat procession" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Grand Entry</span></div>
+      </div>
+      <div class="pgrid-item pgrid-wide" data-cat="baraat" data-title="Baraat Celebration" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Baraat celebration" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">The Celebration</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Groom Arrival" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Groom arrival" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Royal Entry</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Baraat Dance" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Baraat dance" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Dancing Joy</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Baraat Lights" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Baraat lights" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Light & Fire</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Baraat Family" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1478147427282-58a87a433b40?w=600&q=80" alt="Baraat family" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Family March</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Baraat Night" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1602673221577-0b56d7ce446b?w=600&q=80" alt="Baraat night" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Night Procession</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="baraat" data-title="Baraat Arrival Gate" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Baraat gate" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Baraat</span><span class="pgrid-title">Arrival</span></div>
+      </div>
+
+      <!-- MEHNDI (7 photos) -->
+      <div class="pgrid-item pgrid-wide" data-cat="mehndi" data-title="Mehndi Night Celebration" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Mehndi night" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Colorful Night</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="mehndi" data-title="Bride Henna Hands" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Mehndi hands" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Henna Art</span></div>
+      </div>
+      <div class="pgrid-item pgrid-tall" data-cat="mehndi" data-title="Mehndi Bride Portrait" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Mehndi bride" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Mehndi Queen</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="mehndi" data-title="Mehndi Decor" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Mehndi decor" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Floral Decor</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="mehndi" data-title="Mehndi Dance" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Mehndi dance" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Bhangra Joy</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="mehndi" data-title="Mehndi Sisters" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1478147427282-58a87a433b40?w=600&q=80" alt="Mehndi sisters" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">Sisters Together</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="mehndi" data-title="Mehndi Setup" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1602673221577-0b56d7ce446b?w=600&q=80" alt="Mehndi setup" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Mehndi</span><span class="pgrid-title">The Setup</span></div>
+      </div>
+
+      <!-- WALIMA (7 photos) -->
+      <div class="pgrid-item" data-cat="walima" data-title="Walima Reception" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Walima reception" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Grand Reception</span></div>
+      </div>
+      <div class="pgrid-item pgrid-wide" data-cat="walima" data-title="Walima Stage" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80" alt="Walima stage" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Stage Royalty</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="walima" data-title="Walima Bride" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Walima bride" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Bridal Elegance</span></div>
+      </div>
+      <div class="pgrid-item pgrid-tall" data-cat="walima" data-title="Walima Couple Portrait" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Walima couple" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Together Forever</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="walima" data-title="Walima Guests" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Walima guests" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Celebration</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="walima" data-title="Walima Dinner" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Walima dinner" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Feast of Love</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="walima" data-title="Walima Night" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1478147427282-58a87a433b40?w=600&q=80" alt="Walima night" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Walima</span><span class="pgrid-title">Magical Night</span></div>
+      </div>
+
+      <!-- COUPLE (6 photos) -->
+      <div class="pgrid-item pgrid-wide" data-cat="couple" data-title="Couple Portrait — Shangrila" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Couple portrait" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Shangrila Love</span></div>
+      </div>
+      <div class="pgrid-item pgrid-tall" data-cat="couple" data-title="Couple — Mountain Backdrop" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Mountain couple" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Mountain Romance</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="couple" data-title="Couple — Katpana Desert" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1602673221577-0b56d7ce446b?w=600&q=80" alt="Desert couple" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Desert Shoot</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="couple" data-title="Romantic Portrait" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Romantic portrait" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Pure Romance</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="couple" data-title="Couple — Kachura Lake" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1478147427282-58a87a433b40?w=600&q=80" alt="Kachura couple" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Lakeside Love</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="couple" data-title="Couple at Sunset" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Sunset couple" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Couple</span><span class="pgrid-title">Golden Hour</span></div>
+      </div>
+
+      <!-- DETAILS (6 photos) -->
+      <div class="pgrid-item" data-cat="detail" data-title="Wedding Rings" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Wedding rings" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">The Rings</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="detail" data-title="Bridal Bouquet" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Bridal bouquet" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">Floral Beauty</span></div>
+      </div>
+      <div class="pgrid-item pgrid-wide" data-cat="detail" data-title="Wedding Decor Setup" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Wedding decor" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">The Setup</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="detail" data-title="Bridal Jewelry" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Bridal jewelry" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">Gold & Gems</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="detail" data-title="Wedding Cake" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Wedding cake" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">Sweet Moments</span></div>
+      </div>
+      <div class="pgrid-item" data-cat="detail" data-title="Table Setting" onclick="openPhoto(this)">
+        <img src="https://images.unsplash.com/photo-1602673221577-0b56d7ce446b?w=600&q=80" alt="Table setting" loading="lazy"/>
+        <div class="pgrid-hover"><span class="pgrid-cat">Details</span><span class="pgrid-title">Elegant Tables</span></div>
+      </div>
+
+    </div><!-- /photo-grid -->
+
+    <div class="view-all-wrap">
+      <a href="gallery.html" class="btn-gold-lg">View Full Gallery (100+ Photos) →</a>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lb-close" onclick="closeLB()">✕</button>
+    <button class="lb-arrow lb-prev" onclick="lbNav(-1)">‹</button>
+    <div class="lb-img-wrap" id="lbImgWrap">
+      <img id="lbImg" src="" alt=""/>
+      <div class="lb-caption" id="lbCaption"></div>
+    </div>
+    <button class="lb-arrow lb-next" onclick="lbNav(1)">›</button>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+</div>
+
+<!-- SERVICES PREVIEW -->
+<section class="services-sec" id="services">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-tag">What We Do</span>
+      <h2 class="sec-title">Our <em>Services</em></h2>
+    </div>
+    <div class="srv-grid">
+      <a href="services.html#nikah" class="srv-card">
+        <div class="srv-num">01</div>
+        <div class="srv-icon">📸</div>
+        <h3>Wedding Photography</h3>
+        <p>Full nikah-to-walima coverage by our expert team with professional cameras and lenses.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+      <a href="services.html#printing" class="srv-card">
+        <div class="srv-num">02</div>
+        <div class="srv-icon">🖨️</div>
+        <h3>Digital Lab Printing</h3>
+        <p>High-resolution prints, canvas, large-format & same-day passport photos.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+      <a href="services.html#video" class="srv-card">
+        <div class="srv-num">03</div>
+        <div class="srv-icon">🎥</div>
+        <h3>Videography</h3>
+        <p>4K cinematic wedding films, highlights, and drone aerial coverage of K2 backdrop.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+      <a href="services.html#album" class="srv-card">
+        <div class="srv-num">04</div>
+        <div class="srv-icon">🗂️</div>
+        <h3>Photo Albums</h3>
+        <p>Luxury flush-mount albums handcrafted to last generations.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+      <a href="services.html#portrait" class="srv-card">
+        <div class="srv-num">05</div>
+        <div class="srv-icon">👤</div>
+        <h3>Portrait Sessions</h3>
+        <p>Studio or outdoor sessions at Shangrila, Deosai, Katpana Desert & Skardu Fort.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+      <a href="services.html#restore" class="srv-card">
+        <div class="srv-num">06</div>
+        <div class="srv-icon">🖼️</div>
+        <h3>Photo Restoration</h3>
+        <p>Breathe life into old & damaged photos. Colorization, scratch removal & enhancement.</p>
+        <span class="srv-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section class="about-strip">
+  <div class="container about-strip-inner">
+    <div class="as-visual">
+      <div class="as-img-frame">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Studio"/>
+        <div class="as-badge">Est. in Skardu ✦</div>
+      </div>
+    </div>
+    <div class="as-content">
+      <span class="sec-tag">About Us</span>
+      <h2 class="sec-title">Skardu's Most <em>Trusted</em> Studio</h2>
+      <p>Haider-2 Digital Lab is Gilgit-Baltistan's premier photography studio, nestled in the shadow of the Karakoram. We have been capturing weddings, portraits, and defining life moments for over 8 years.</p>
+      <p>Every image we create is shaped by the mountains that surround us — epic, timeless, and full of emotion.</p>
+      <div class="as-badges">
+        <span>🏔️ Skardu Based</span>
+        <span>📷 Pro Equipment</span>
+        <span>⚡ Fast Delivery</span>
+        <span>💯 Satisfaction Guaranteed</span>
+      </div>
+      <a href="about.html" class="btn-gold">Our Story →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-tag">Client Love</span>
+      <h2 class="sec-title">What People <em>Say</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The wedding photos exceeded every expectation. They captured every emotional moment beautifully. The Shangrila backdrop looked like a dream!"</p>
+        <div class="testi-author"><div class="tauth-av">F</div><div><strong>Fatima & Ahmed</strong><span>Wedding — Skardu 2024</span></div></div>
+      </div>
+      <div class="testi-card featured">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Best digital lab in all of Gilgit-Baltistan. Print quality is incredible and the team is so professional. Our album is a masterpiece I will treasure forever."</p>
+        <div class="testi-author"><div class="tauth-av">Z</div><div><strong>Zara Hussain</strong><span>Album Printing — 2024</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"They restored my parents' old wedding photos to absolute perfection. I cried when I saw the results. Haider-2 Digital Lab is truly special."</p>
+        <div class="testi-author"><div class="tauth-av">K</div><div><strong>Khalid Mir</strong><span>Photo Restoration — 2023</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <div class="cta-bg" style="background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=80')"></div>
+  <div class="cta-overlay"></div>
+  <div class="container cta-inner">
+    <h2>Ready to Book Your <em>Dream Wedding?</em></h2>
+    <p>Limited slots available for 2025 weddings. Secure your date today before it's gone.</p>
+    <a href="booking.html" class="btn-gold-lg">📅 Reserve Your Date ✦</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">H<sup>2</sup></span>
+        <div class="logo-text"><span class="logo-main">DIGITAL LAB</span><span class="logo-sub">SKARDU</span></div>
+      </a>
+      <p>Skardu's premier digital lab & wedding photography studio. Capturing extraordinary moments in the world's most extraordinary place.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">fb</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="https://wa.me/92XXXXXXXXXX" aria-label="WhatsApp">wa</a>
+        <a href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Wedding Photography</a></li>
+        <li><a href="services.html">Digital Printing</a></li>
+        <li><a href="services.html">Videography</a></li>
+        <li><a href="services.html">Photo Albums</a></li>
+        <li><a href="services.html">Portraits</a></li>
+        <li><a href="services.html">Photo Restoration</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>📍 Skardu, Gilgit-Baltistan, Pakistan</p>
+      <p>📞 <a href="tel:+92XXXXXXXXXX">+92 XXX XXXXXXX</a></p>
+      <p>✉️ <a href="mailto:info@haider2lab.pk">info@haider2lab.pk</a></p>
+      <p>🕐 Mon–Sat: 9am–7pm</p>
+      <a href="https://wa.me/92XXXXXXXXXX" class="wa-btn" target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Haider-2 Digital Lab, Skardu. All rights reserved.</p>
+    <p>Made with ❤️ in Pakistan 🇵🇰</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/92XXXXXXXXXX" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.463 3.488"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

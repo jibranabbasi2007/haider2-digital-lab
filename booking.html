@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Book Now | Haider-2 Digital Lab Skardu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"/>
+<style>
+/* ── BOOKING-PAGE SPECIFIC STYLES ── */
+.booking-hero {
+  background: linear-gradient(135deg, #0d1117 0%, #0a1520 60%, #120918 100%);
+  padding: 140px 0 60px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.booking-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 80%, rgba(200,162,82,.08), transparent 60%);
+}
+.booking-hero .sec-tag { margin-bottom: 14px; display: inline-block; }
+.booking-hero h1 {
+  font-family: var(--ff-head);
+  font-size: clamp(52px, 8vw, 100px);
+  line-height: 1; letter-spacing: .02em;
+  margin-bottom: 14px; position: relative;
+}
+.booking-hero h1 em {
+  font-family: var(--ff-serif); font-style: italic;
+  color: var(--gold); font-size: 1.04em;
+}
+.booking-hero p {
+  color: var(--muted); font-size: 17px;
+  max-width: 540px; margin: 0 auto; position: relative;
+}
+
+/* ── BOOKING LAYOUT ── */
+.booking-wrap { padding: 70px 0 100px; }
+.booking-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ── SIDEBAR ── */
+.bk-sidebar { display: flex; flex-direction: column; gap: 20px; }
+.bk-steps-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 32px;
+}
+.bk-steps-card h3 {
+  font-family: var(--ff-head);
+  font-size: 24px; margin-bottom: 24px; letter-spacing: .05em;
+}
+.bk-steps-card h3 em {
+  font-family: var(--ff-serif); font-style: italic; color: var(--gold);
+}
+.step-list { display: flex; flex-direction: column; gap: 20px; }
+.step-item { display: flex; gap: 14px; align-items: flex-start; }
+.step-circle {
+  width: 36px; height: 36px; flex-shrink: 0;
+  background: var(--gold); color: #080808;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--ff-head); font-size: 14px; font-weight: 700;
+}
+.step-item strong { display: block; font-size: 14px; margin-bottom: 3px; }
+.step-item p { color: var(--muted); font-size: 13px; margin: 0; line-height: 1.5; }
+
+.bk-avail-card {
+  background: rgba(200,162,82,.07);
+  border: 1px solid rgba(200,162,82,.2);
+  border-radius: 16px;
+  padding: 22px;
+}
+.bk-avail-card h4 { font-size: 15px; margin-bottom: 8px; }
+.bk-avail-card p { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 0; }
+
+.bk-contact-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+}
+.bk-contact-card p { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.bk-contact-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.bk-contact-btns a {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 10px 16px; border-radius: 100px;
+  font-size: 13px; font-weight: 600;
+  background: var(--surf2); border: 1px solid var(--border2);
+  color: var(--text); transition: var(--tr);
+}
+.bk-contact-btns a:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── BOOKING FORM CARD ── */
+.bk-form-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 44px;
+}
+.bk-form-card h2 {
+  font-family: var(--ff-head);
+  font-size: 36px; margin-bottom: 6px; letter-spacing: .03em;
+}
+.bk-form-card h2 em {
+  font-family: var(--ff-serif); font-style: italic; color: var(--gold);
+}
+.bk-form-card > p {
+  color: var(--muted); font-size: 14px; margin-bottom: 36px;
+}
+
+/* ── FORM SECTIONS ── */
+.form-section {
+  border-top: 1px solid var(--border);
+  margin-top: 28px; padding-top: 24px;
+}
+.form-section-label {
+  font-family: var(--ff-head);
+  font-size: 14px; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 18px; display: flex; align-items: center; gap: 8px;
+}
+.form-section-label span { font-size: 16px; }
+
+.f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.f-grp { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; }
+.f-grp label {
+  font-size: 12px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+.f-grp input, .f-grp select, .f-grp textarea {
+  background: var(--bg3);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 16px;
+  color: var(--text);
+  font-size: 15px;
+  transition: var(--tr);
+  outline: none;
+  -webkit-appearance: none;
+  font-family: var(--ff-body);
+}
+.f-grp input::placeholder, .f-grp textarea::placeholder { color: var(--dim); }
+.f-grp input:focus, .f-grp select:focus, .f-grp textarea:focus {
+  border-color: var(--gold);
+  background: rgba(200,162,82,.04);
+  box-shadow: 0 0 0 3px rgba(200,162,82,.12);
+}
+.f-grp select option { background: var(--bg2); }
+.f-grp textarea { resize: vertical; min-height: 110px; }
+
+/* ── CHECKBOX SERVICES ── */
+.services-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 10px; margin-bottom: 16px;
+}
+.srv-check {
+  display: flex; align-items: center; gap: 12px;
+  cursor: pointer;
+  background: var(--bg3);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: var(--tr);
+  user-select: none;
+}
+.srv-check:hover { border-color: var(--border2); }
+.srv-check input[type="checkbox"] { display: none; }
+.srv-check-box {
+  width: 20px; height: 20px; flex-shrink: 0;
+  border: 2px solid var(--border2);
+  border-radius: 5px;
+  transition: var(--tr);
+  position: relative;
+  background: transparent;
+}
+.srv-check:has(input:checked) {
+  border-color: rgba(200,162,82,.5);
+  background: rgba(200,162,82,.07);
+}
+.srv-check:has(input:checked) .srv-check-box {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.srv-check:has(input:checked) .srv-check-box::after {
+  content: '';
+  position: absolute;
+  left: 5px; top: 2px;
+  width: 6px; height: 10px;
+  border: 2px solid #080808;
+  border-top: none; border-left: none;
+  transform: rotate(45deg);
+}
+.srv-check-label {
+  display: flex; flex-direction: column; gap: 2px;
+}
+.srv-check-label strong { font-size: 14px; font-weight: 600; }
+.srv-check-label small { font-size: 11px; color: var(--muted); }
+
+/* ── SUBMIT BUTTON ── */
+.submit-section {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 20px 40px;
+  background: var(--gold);
+  color: #080808;
+  border: none;
+  border-radius: 100px;
+  font-family: var(--ff-head);
+  font-size: 22px;
+  letter-spacing: .08em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--tr);
+  position: relative;
+  overflow: hidden;
+}
+.submit-btn::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 0%, rgba(255,255,255,.15) 50%, transparent 100%);
+  transform: translateX(-100%);
+  transition: transform .5s;
+}
+.submit-btn:hover::before { transform: translateX(100%); }
+.submit-btn:hover {
+  background: var(--gold2);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(200,162,82,.4);
+}
+.submit-btn:active { transform: translateY(-1px); }
+.submit-btn:disabled {
+  opacity: .65; cursor: not-allowed;
+  transform: none; box-shadow: none;
+}
+.submit-btn .btn-icon { font-size: 20px; }
+.submit-note {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--dim);
+  line-height: 1.6;
+}
+.submit-note a { color: var(--gold); }
+.submit-note a:hover { text-decoration: underline; }
+
+/* ── STATUS MESSAGE ── */
+.booking-status {
+  display: none;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.booking-status.ok {
+  display: block;
+  background: rgba(17,196,179,.12);
+  border: 1px solid rgba(17,196,179,.35);
+  color: #11c4b3;
+}
+.booking-status.err {
+  display: block;
+  background: rgba(248,113,113,.1);
+  border: 1px solid rgba(248,113,113,.3);
+  color: #f87171;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .booking-layout { grid-template-columns: 1fr; }
+  .bk-sidebar { display: grid; grid-template-columns: 1fr 1fr; }
+  .bk-form-card { padding: 28px 20px; }
+  .f-row { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .bk-sidebar { grid-template-columns: 1fr; }
+  .bk-form-card { padding: 22px 16px; }
+  .submit-btn { font-size: 18px; padding: 18px 28px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-mark">H<sup>2</sup></span>
+    <div class="logo-text">
+      <span class="logo-main">DIGITAL LAB</span>
+      <span class="logo-sub">SKARDU</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+    <li><a href="booking.html" class="nav-cta">📅 Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="booking-hero">
+  <span class="sec-tag">Reserve Your Date</span>
+  <h1>Book a <em>Session</em></h1>
+  <p>Fill in the form below and we'll confirm your booking within 24 hours</p>
+</header>
+
+<!-- BOOKING SECTION -->
+<section class="booking-wrap">
+  <div class="container">
+    <div class="booking-layout">
+
+      <!-- ── SIDEBAR ── -->
+      <aside class="bk-sidebar">
+
+        <div class="bk-steps-card">
+          <h3>How It <em>Works</em></h3>
+          <div class="step-list">
+            <div class="step-item">
+              <div class="step-circle">01</div>
+              <div>
+                <strong>Fill This Form</strong>
+                <p>Provide your event details and preferred date below</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-circle">02</div>
+              <div>
+                <strong>We Confirm</strong>
+                <p>We'll call or WhatsApp you within 24 hours to confirm</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-circle">03</div>
+              <div>
+                <strong>Pay Deposit</strong>
+                <p>30% deposit secures your date. Balance paid on event day</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-circle">04</div>
+              <div>
+                <strong>We Show Up</strong>
+                <p>Our team arrives early, fully equipped, ready to capture magic</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bk-avail-card">
+          <h4>📅 Availability Note</h4>
+          <p>Summer season (May–September) slots fill up fast. Book now to secure your preferred team for 2025 weddings.</p>
+        </div>
+
+        <div class="bk-contact-card">
+          <p>Need help choosing a package?</p>
+          <div class="bk-contact-btns">
+            <a href="tel:+92XXXXXXXXXX">📞 Call Us</a>
+            <a href="https://wa.me/92XXXXXXXXXX" target="_blank">💬 WhatsApp</a>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- ── BOOKING FORM ── -->
+      <div class="bk-form-card">
+        <h2>Booking <em>Request</em></h2>
+        <p>All fields marked * are required. We respect your privacy.</p>
+
+        <!-- Status Message -->
+        <div class="booking-status" id="bookingStatus"></div>
+
+        <form id="bookingForm" action="php/booking.php" method="POST" novalidate>
+
+          <!-- PERSONAL INFO -->
+          <div class="form-section-label"><span>👤</span> Personal Information</div>
+          <div class="f-row">
+            <div class="f-grp">
+              <label for="client_name">Full Name *</label>
+              <input type="text" id="client_name" name="client_name" required placeholder="Muhammad Ali Khan"/>
+            </div>
+            <div class="f-grp">
+              <label for="client_phone">Phone Number *</label>
+              <input type="tel" id="client_phone" name="client_phone" required placeholder="+92 300 0000000"/>
+            </div>
+          </div>
+          <div class="f-grp">
+            <label for="client_email">Email Address (optional)</label>
+            <input type="email" id="client_email" name="client_email" placeholder="you@example.com"/>
+          </div>
+
+          <!-- EVENT DETAILS -->
+          <div class="form-section">
+            <div class="form-section-label"><span>📅</span> Event Details</div>
+            <div class="f-grp">
+              <label for="event_type">Event Type *</label>
+              <select id="event_type" name="event_type" required>
+                <option value="">— Select event type —</option>
+                <option value="wedding">Wedding (Full Package)</option>
+                <option value="nikah">Nikah Only</option>
+                <option value="walima">Walima Only</option>
+                <option value="engagement">Engagement / Mangni</option>
+                <option value="portrait">Portrait Session</option>
+                <option value="family">Family Photos</option>
+                <option value="corporate">Corporate Event</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="f-row">
+              <div class="f-grp">
+                <label for="event_date">Event Date *</label>
+                <input type="date" id="event_date" name="event_date" required/>
+              </div>
+              <div class="f-grp">
+                <label for="guest_count">Approximate Guests</label>
+                <input type="number" id="guest_count" name="guest_count" placeholder="e.g. 200" min="1"/>
+              </div>
+            </div>
+            <div class="f-grp">
+              <label for="event_location">Event Location *</label>
+              <input type="text" id="event_location" name="event_location" required placeholder="e.g. Shangrila Resort, Skardu"/>
+            </div>
+          </div>
+
+          <!-- SERVICE SELECTION -->
+          <div class="form-section">
+            <div class="form-section-label"><span>📸</span> Select Services *</div>
+            <div class="services-grid">
+              <label class="srv-check">
+                <input type="checkbox" name="services[]" value="photography"/>
+                <div class="srv-check-box"></div>
+                <div class="srv-check-label">
+                  <strong>📸 Photography</strong>
+                  <small>Professional photo coverage</small>
+                </div>
+              </label>
+              <label class="srv-check">
+                <input type="checkbox" name="services[]" value="videography"/>
+                <div class="srv-check-box"></div>
+                <div class="srv-check-label">
+                  <strong>🎥 Videography</strong>
+                  <small>4K cinematic wedding film</small>
+                </div>
+              </label>
+              <label class="srv-check">
+                <input type="checkbox" name="services[]" value="drone"/>
+                <div class="srv-check-box"></div>
+                <div class="srv-check-label">
+                  <strong>🚁 Drone Footage</strong>
+                  <small>Aerial shots of venue & mountains</small>
+                </div>
+              </label>
+              <label class="srv-check">
+                <input type="checkbox" name="services[]" value="album"/>
+                <div class="srv-check-box"></div>
+                <div class="srv-check-label">
+                  <strong>🗂️ Photo Album</strong>
+                  <small>Luxury flush-mount album</small>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- PACKAGE & EXTRAS -->
+          <div class="form-section">
+            <div class="form-section-label"><span>💎</span> Package & Preferences</div>
+            <div class="f-grp">
+              <label for="package">Preferred Package</label>
+              <select id="package" name="package">
+                <option value="">— Select a package (optional) —</option>
+                <option value="essential">Essential — PKR 60,000</option>
+                <option value="premium">Premium — PKR 120,000 ⭐ Most Popular</option>
+                <option value="elite">Elite — PKR 200,000</option>
+                <option value="custom">Custom / Discuss with team</option>
+              </select>
+            </div>
+            <div class="f-grp">
+              <label for="referral_source">How Did You Hear About Us?</label>
+              <select id="referral_source" name="referral_source">
+                <option value="">— Select —</option>
+                <option value="google">Google Search</option>
+                <option value="facebook">Facebook</option>
+                <option value="instagram">Instagram</option>
+                <option value="whatsapp">WhatsApp</option>
+                <option value="friend">Friend / Family Referral</option>
+                <option value="previous-client">Previous Client</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="f-grp">
+              <label for="special_requests">Special Requests / Notes</label>
+              <textarea id="special_requests" name="special_requests" rows="4"
+                placeholder="Any specific shots, locations, preferences or requirements..."></textarea>
+            </div>
+          </div>
+
+          <!-- ── SUBMIT BUTTON ── -->
+          <div class="submit-section">
+            <button type="submit" class="submit-btn" id="bookingSubmit">
+              <span class="btn-icon">📅</span>
+              <span id="submitText">SUBMIT BOOKING REQUEST</span>
+              <span class="btn-icon">→</span>
+            </button>
+            <p class="submit-note">
+              By submitting you agree to our booking terms. We will contact you within
+              <strong>24 hours</strong> to confirm availability and discuss details.<br/>
+              Questions? <a href="https://wa.me/92XXXXXXXXXX" target="_blank">WhatsApp us directly</a>.
+            </p>
+          </div>
+
+        </form>
+      </div><!-- /bk-form-card -->
+
+    </div><!-- /booking-layout -->
+  </div><!-- /container -->
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">H<sup>2</sup></span>
+        <div class="logo-text">
+          <span class="logo-main">DIGITAL LAB</span>
+          <span class="logo-sub">SKARDU</span>
+        </div>
+      </a>
+      <p>Skardu's premier digital lab & wedding photography studio.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">fb</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="https://wa.me/92XXXXXXXXXX" aria-label="WhatsApp">wa</a>
+        <a href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Wedding Photography</a></li>
+        <li><a href="services.html">Digital Printing</a></li>
+        <li><a href="services.html">Videography</a></li>
+        <li><a href="services.html">Photo Albums</a></li>
+        <li><a href="services.html">Photo Restoration</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>📍 Skardu, Gilgit-Baltistan, Pakistan</p>
+      <p>📞 <a href="tel:+92XXXXXXXXXX">+92 XXX XXXXXXX</a></p>
+      <p>✉️ <a href="mailto:info@haider2lab.pk">info@haider2lab.pk</a></p>
+      <p>🕐 Mon–Sat: 9am – 7pm</p>
+      <a href="https://wa.me/92XXXXXXXXXX" class="wa-btn" target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Haider-2 Digital Lab, Skardu. All rights reserved.</p>
+    <p>Made with ❤️ in Pakistan 🇵🇰</p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/92XXXXXXXXXX" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.463 3.488"/>
+  </svg>
+</a>
+
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
